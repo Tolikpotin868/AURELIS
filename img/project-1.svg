@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Фасад частного дома">
+  <defs>
+    <radialGradient id="glow1" cx="70%" cy="18%" r="65%">
+      <stop offset="0" stop-color="#C6A972" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#C6A972" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111417"/>
+      <stop offset="1" stop-color="#0B0D10"/>
+    </linearGradient>
+    <linearGradient id="glass1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C6A972" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#C6A972" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#sky1)"/>
+  <rect width="800" height="1000" fill="url(#glow1)"/>
+
+  <!-- sun -->
+  <circle cx="636" cy="214" r="86" fill="none" stroke="#C6A972" stroke-opacity="0.28"/>
+
+  <!-- distant hills -->
+  <path d="M0 700 L130 640 L250 690 L390 620 L520 680 L650 630 L800 690" fill="none" stroke="#C6A972" stroke-opacity="0.12"/>
+
+  <!-- house -->
+  <rect x="150" y="468" width="500" height="332" fill="#C6A972" fill-opacity="0.035" stroke="#C6A972" stroke-opacity="0.55"/>
+  <rect x="118" y="452" width="564" height="14" fill="#C6A972" fill-opacity="0.16" stroke="#C6A972" stroke-opacity="0.6"/>
+
+  <!-- glass wall -->
+  <rect x="188" y="500" width="304" height="272" fill="url(#glass1)" stroke="#C6A972" stroke-opacity="0.45"/>
+  <g stroke="#C6A972" stroke-opacity="0.32">
+    <line x1="264" y1="500" x2="264" y2="772"/>
+    <line x1="340" y1="500" x2="340" y2="772"/>
+    <line x1="416" y1="500" x2="416" y2="772"/>
+    <line x1="188" y1="590" x2="492" y2="590"/>
+    <line x1="188" y1="680" x2="492" y2="680"/>
+  </g>
+
+  <!-- cantilever -->
+  <rect x="540" y="604" width="178" height="196" fill="#0B0D10" fill-opacity="0.6" stroke="#C6A972" stroke-opacity="0.5"/>
+  <line x1="540" y1="640" x2="718" y2="640" stroke="#C6A972" stroke-opacity="0.28"/>
+
+  <!-- slabs -->
+  <rect x="150" y="556" width="390" height="8" fill="#C6A972" fill-opacity="0.18"/>
+  <line x1="150" y1="640" x2="540" y2="640" stroke="#C6A972" stroke-opacity="0.18"/>
+
+  <!-- ground -->
+  <line x1="56" y1="800" x2="744" y2="800" stroke="#C6A972" stroke-opacity="0.55"/>
+
+  <!-- steps -->
+  <g stroke="#C6A972" stroke-opacity="0.3">
+    <line x1="330" y1="800" x2="300" y2="828"/>
+    <line x1="370" y1="800" x2="340" y2="828"/>
+    <line x1="300" y1="828" x2="500" y2="828"/>
+    <line x1="500" y1="828" x2="470" y2="800"/>
+  </g>
+
+  <!-- tree -->
+  <line x1="104" y1="800" x2="104" y2="626" stroke="#C6A972" stroke-opacity="0.5"/>
+  <circle cx="104" cy="590" r="62" fill="none" stroke="#C6A972" stroke-opacity="0.4"/>
+  <circle cx="72" cy="620" r="40" fill="none" stroke="#C6A972" stroke-opacity="0.22"/>
+  <circle cx="138" cy="626" r="34" fill="none" stroke="#C6A972" stroke-opacity="0.22"/>
+
+  <!-- texture lines -->
+  <g stroke="#C6A972" stroke-opacity="0.06">
+    <line x1="60" y1="860" x2="740" y2="860"/>
+    <line x1="60" y1="890" x2="740" y2="890"/>
+    <line x1="60" y1="920" x2="740" y2="920"/>
+    <line x1="60" y1="950" x2="740" y2="950"/>
+  </g>
+</svg>
